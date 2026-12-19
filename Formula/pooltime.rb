@@ -10,23 +10,23 @@ class Pooltime < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/chrisjenx/pooltime/releases/download/v1.26.1/pooltime-1.26.1-aarch64-apple-darwin.tar.gz"
-      sha256 "7b1225d1cd8d7edf7ce45928bf9ad6356d4bffc75a66467744c3afa54059b5c6" # sha256 filled by release
+      url "https://github.com/chrisjenx/pooltime/releases/download/v1.26.2/pooltime-1.26.2-aarch64-apple-darwin.tar.gz"
+      sha256 "d3814554c4e17e7accfc3249d9e7ecc074fee4b66bb772b5fefff7247058856c" # sha256 filled by release
     end
     on_intel do
-      url "https://github.com/chrisjenx/pooltime/releases/download/v1.26.1/pooltime-1.26.1-x86_64-apple-darwin.tar.gz"
-      sha256 "d0183e17e5eb26be8f3fe0f356a186a44ac4cdae3ffa166ad3dc3901c79c793f" # sha256 filled by release
+      url "https://github.com/chrisjenx/pooltime/releases/download/v1.26.2/pooltime-1.26.2-x86_64-apple-darwin.tar.gz"
+      sha256 "a6d159b8104eaf3cd5dbdc0da534547c7b748704cdfcf2eceda2bb541c70152b" # sha256 filled by release
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/chrisjenx/pooltime/releases/download/v1.26.1/pooltime-1.26.1-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "7af035f6e1604c85eb73d07ac562c75a717b930ff0341e365d7d2588fa4e435e" # sha256 filled by release
+      url "https://github.com/chrisjenx/pooltime/releases/download/v1.26.2/pooltime-1.26.2-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "0fe4628dcdbcf39c8f39580a1cf9ec84c78b61a3b684041833d7a93bf9e9bff5" # sha256 filled by release
     end
     on_intel do
-      url "https://github.com/chrisjenx/pooltime/releases/download/v1.26.1/pooltime-1.26.1-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "af86946c400237eee29db28bb8f8f5f5537163f6fffd86a76c3a32f50fc966d1" # sha256 filled by release
+      url "https://github.com/chrisjenx/pooltime/releases/download/v1.26.2/pooltime-1.26.2-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "6c2bf434933b8d6fee1de7479425a26cdcada59e548870d1dbc192ccd58c72cd" # sha256 filled by release
     end
   end
 

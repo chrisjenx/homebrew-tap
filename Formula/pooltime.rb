@@ -9,25 +9,25 @@ class Pooltime < Formula
   license "MIT"
 
   bottle do
-    root_url "https://github.com/chrisjenx/pooltime/releases/download/v1.88.0"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma: "cdbc630622bd2c214cef9513d8ef3c18ec1e3f63095cc06a0594b9d02d9b3ec1"
+    root_url "https://github.com/chrisjenx/pooltime/releases/download/v1.89.0"
+    sha256 cellar: :any_skip_relocation, arm64_sonoma: "cfac4814751c692edfc9f219f295dcd2e1d6e0779f34813268a75f33a2fc1224"
   end
 
   on_macos do
-    url "https://github.com/chrisjenx/pooltime/releases/download/v1.88.0/pooltime-1.88.0-aarch64-apple-darwin.tar.gz"
-    sha256 "4fb9d9919ec51c5a6e446bc7d69cc3141862d5c5743f5e7a2ad3410d32df1e01" # sha256 filled by release
+    url "https://github.com/chrisjenx/pooltime/releases/download/v1.89.0/pooltime-1.89.0-aarch64-apple-darwin.tar.gz"
+    sha256 "e1beb80318de83c15999097dff3c515d1071a1fdf9c7ebc1573a2f797b3a95a0" # sha256 filled by release
 
     depends_on arch: :arm64
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/chrisjenx/pooltime/releases/download/v1.88.0/pooltime-1.88.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "67c9a64343e52d833d6012bc90bd262283c730fa9a3be582f252aa73db572ff9" # sha256 filled by release
+      url "https://github.com/chrisjenx/pooltime/releases/download/v1.89.0/pooltime-1.89.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "c1291595badefc353e99e568033b0c4c1ae945eeadc5d4a423ad1a696aaa89cb" # sha256 filled by release
     end
     on_intel do
-      url "https://github.com/chrisjenx/pooltime/releases/download/v1.88.0/pooltime-1.88.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "d9c553edb20ae31eecea818b8db1ba1a94999f2e5551fbf4db1b3ba3216afae7" # sha256 filled by release
+      url "https://github.com/chrisjenx/pooltime/releases/download/v1.89.0/pooltime-1.89.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "41badc8a6ea6465443b99e10764dfaa16bd2c1c8c24dbb9eaf37288c61d601c9" # sha256 filled by release
     end
   end
 
